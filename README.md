@@ -18,7 +18,7 @@ I enjoy building **real-world applications**, exploring **modern web technologie
 ## 🛠️ Skills & Tools
 
 **Programming Languages**  
-- C, C++, Python, JavaScript  
+- C++, Python, JavaScript  
 
 **Core Computer Science**  
 - Data Structures & Algorithms  
@@ -34,7 +34,7 @@ I enjoy building **real-world applications**, exploring **modern web technologie
 - Git, GitHub, VS Code  
 
 **Hardware / IoT**  
-- Arduino, Sensors, Embedded Systems (basic)
+- Arduino, Embedded Systems (basic)
 
 ---
 
@@ -91,6 +91,31 @@ https://github.com/Vikash-Kumar-23/Instagram-clone
 https://legal-document-summarizer-project-nuaghjqlum4c5wk5l5tvwg.streamlit.app/
 
 ---
+
+## 🌍 Open Source Contributions
+
+I enjoy contributing to popular open-source projects by fixing bugs, improving functionality, and adding small but useful enhancements.
+
+### Recent Merged Contributions
+
+- **[python/mypy#20858](https://github.com/python/mypy/pull/20858)** — *Merged February 2026*  
+  Enhanced `stubtest` to properly check `Final` variables with literal values against their runtime counterparts. This improves the accuracy of type stub validation and prevents silent mismatches.
+
+- **[joomla/joomla-cms#47248](https://github.com/joomla/joomla-cms/pull/47248)** — *Merged March 2026*  
+  Fixed unnecessary loading of workflow graph assets and strings when the "Enable Workflows" option is disabled in Joomla 6.1. This optimizes page performance by conditionally including assets only when needed.
+
+- **[matplotlib/matplotlib#31323](https://github.com/matplotlib/matplotlib/pull/31323)** — *Merged March 2026*  
+  Prevented a crash when calling `.remove()` on a `SubFigure` that contains subplots. Added a safe guard in `Artist.remove()` and included a regression test.
+
+- **[vacanza/holidays#3376](https://github.com/vacanza/holidays/pull/3376)** — *Merged March 2026*  
+  Added `"TG"` as a subdivision alias for Telangana (`"TS"`) in the India holidays module. Updated documentation and ensured backward compatibility.
+
+---
+
+These contributions span **type checking (mypy)**, **content management systems (Joomla)**, **data visualization (Matplotlib)**, and **Python date utilities (holidays)**.
+
+I'm always looking for more opportunities to contribute to open-source projects. Feel free to reach out if you have interesting issues or ideas!
+
 
 ## 📫 Contact Me
 - 📧 Email: vikashsio793@gmail.com  
