@@ -1,132 +1,79 @@
 # Hi there 👋, I'm Vikash Kumar
 
-🎓 Engineering Student | 💻 Backend & Full-Stack Enthusiast | 🚀 Problem Solver  
+🎓 **Third-Year EC Engineering Student @ VJTI Mumbai** | 💻 **Backend Developer** | 🚀 **Open Source Contributor & GSoC '26 Aspirant**
+
+### 👨‍💻 About Me
+
+I am an engineering student with a deep passion for scalable backend systems, modern web technologies, and solving complex algorithmic challenges. I thrive on building real-world applications and actively contributing to large-scale open-source ecosystems.
+
+- 🎓 **Education:** 3rd Year Electronics & Communication (EC) Engineering student at VJTI, Mumbai.
+- ⚔️ **Problem Solving:** Achieved  LeetCode Rating: 1832 with 290+ DSA problems solved in C++.
+- 🌱 **Currently Learning:** Advanced System Design, MERN Stack, and Machine Learning concepts.
+- 💡 **Interests:** High-performance web applications, API design, and open-source development (JWoC Mentee, actively preparing for Google Summer of Code 2026).
+- 🤝 **Looking for:** Internships, collaborative projects, and impactful open-source issues to tackle.
 
 ---
 
-## 👨‍💻 About Me
-I am an engineering student with a strong interest in **software development, backend systems, and problem-solving**.  
-I enjoy building **real-world applications**, exploring **modern web technologies**, and continuously improving my skills through hands-on projects.
+### 🌍 Open Source Contributions
 
-- 🎓 Engineering student (Electronics / CS-related background)  
-- 🌱 Currently learning **Data Structures & Algorithms, Backend Development, and AI concepts**  
-- 💡 Interested in **scalable systems, web applications, and open-source**  
-- 🤝 Open to **internships, collaborations, and open-source contributions**
+I am deeply passionate about the open-source community and regularly contribute to major projects by fixing bugs, improving type safety, and optimizing performance. 
 
----
+**🏆 Recent Merged Contributions:**
 
-## 🛠️ Skills & Tools
+* **[Matplotlib](https://github.com/matplotlib/matplotlib)**
+    * [`#31413`](https://github.com/matplotlib/matplotlib/pull/31413): **[ENH] Support partial `figsize` with `None`** — Enhanced the pyplot API to allow developers to specify partial figure dimensions, greatly improving flexibility in plot generation.
+    * [`#31323`](https://github.com/matplotlib/matplotlib/pull/31323): **Fixed SubFigure `.remove()` crash** — Prevented application crashes when removing a SubFigure containing subplots by adding internal safeguards and regression tests.
+* **[Python / mypy](https://github.com/python/mypy)**
+    * [`#20858`](https://github.com/python/mypy/pull/20858): **Enhanced `stubtest` accuracy** — Upgraded the type-checker to properly validate `Final` variables with literal values against runtime counterparts, preventing silent mismatches.
+* **[Joomla CMS](https://github.com/joomla/joomla-cms)**
+    * [`#47248`](https://github.com/joomla/joomla-cms/pull/47248): **Optimized Asset Loading** — Improved page performance in Joomla 6.1 by conditionally loading workflow graph assets only when the "Enable Workflows" setting is active.
+* **[ArxLang (`irx`)](https://github.com/arxlang/irx)**
+    * [`#240`](https://github.com/arxlang/irx/pull/240): **Core Enhancements** — Contributed logic improvements and stability fixes to the `irx` compiler and toolchain codebase.
+* **[Python Holidays](https://github.com/vacanza/holidays)**
+    * [`#3376`](https://github.com/vacanza/holidays/pull/3376): **Expanded Regional Support** — Added "TG" as a subdivision alias for Telangana in the India holidays module, updating docs and ensuring backward compatibility.
 
-**Programming Languages**  
-- C++, Python, JavaScript  
-
-**Core Computer Science**  
-- Data Structures & Algorithms  
-- Object-Oriented Programming  
-- DBMS, Operating Systems  
-
-**Web Development**  
-- HTML, CSS, JavaScript  
-- Node.js, Express.js  
-
-**Databases & Tools**  
-- MongoDB  
-- Git, GitHub, VS Code  
-
-**Hardware / IoT**  
-- Arduino, Embedded Systems (basic)
+> *I'm always looking for more opportunities to contribute! Feel free to reach out if you have interesting issues or ideas.*
 
 ---
 
-## 🌐 Personal Portfolio Website  
-*A responsive portfolio showcasing my projects, skills, and experience*  
+### 🛠️ Skills & Tools
 
-- Clean, modern, and fully responsive design  
-- Highlights **projects, skills, and contact details**  
-- Deployed using **GitHub Pages**  
-- Tech Stack: HTML, CSS, JavaScript  
-
-🔗 **Live Website:**  
-https://vikash-kumar-23.github.io/Portfolio/
+* **Programming Languages:** C++, Python, JavaScript
+* **Core Computer Science:** Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networking
+* **Web Development:** HTML, CSS, JavaScript, Node.js, Express.js
+* **Databases & Tools:** MongoDB, Git, GitHub, VS Code
+* **Hardware / IoT:** Arduino, Embedded Systems, Verilog
 
 ---
 
-## 🚀 Projects
+### 🚀 Featured Projects
 
-### 🍔 Food Discovery & Delivery Platform  
-*A modern food discovery platform inspired by **Zomato** and **Instagram Reels***  
+🍔 **[Zomato-Inspired Food Discovery Platform](https://github.com/Vikash-Kumar-23/Zomato-MERN-Project)**
+* A robust full-stack food discovery platform replacing static menus with a **vertical, scrollable video feed** (similar to Instagram Reels).
+* Engineered a secure backend with JWT authentication and integrated ImageKit for efficient third-party cloud storage and media delivery.
+* **Tech Stack:** MERN Stack (MongoDB, Express.js, React.js, Node.js), JWT, ImageKit, Axios
 
-- Built a **vertical, scrollable video feed** for food discovery  
-- Users explore restaurants via **short videos** instead of static menus  
-- Focused on **modern UI/UX and smooth interactions**  
-- Tech Stack: HTML, CSS, JavaScript  
+🌐 **[3D Interactive Personal Portfolio](https://vikash-kumar-23.github.io/Portfolio/)**
+* A highly performant, modern developer portfolio featuring complex 3D models and smooth, scroll-triggered animations.
+* Implemented functional contact forms using EmailJS and ensured responsive layout adjustments across all devices.
+* **Tech Stack:** React.js (Vite), Tailwind CSS v4, Three.js, React Three Fiber, GSAP, EmailJS
 
-🔗 **GitHub Repository:**  
-https://github.com/Vikash-Kumar-23/Zomato-MERN-Project
+📸 **[Instagram Clone – Backend Architecture](https://github.com/Vikash-Kumar-23/Instagram-clone)**
+* A scalable backend system replicating core Instagram features with REST APIs for authentication, posts, likes, and comments.
+* Implemented secure login and authorization protocols with scalability in mind.
+* **Tech Stack:** Node.js, Express.js, MongoDB
 
----
-
-### 📸 Instagram Clone – Backend Development  
-*A scalable backend system replicating core Instagram features*  
-
-- Developed REST APIs for **authentication, posts, likes, and comments**  
-- Implemented **secure login and authorization**  
-- Designed backend with scalability in mind  
-- Tech Stack: Node.js, Express.js, MongoDB  
-
-🔗 **GitHub Repository:**  
-https://github.com/Vikash-Kumar-23/Instagram-clone
+⚖️ **[AI-Powered Legal Document Assistant](https://legal-document-summarizer-project-nuaghjqlum4c5wk5l5tvwg.streamlit.app/)**
+* An intelligent NLP system that automatically summarizes legal documents, identifies potential risks, and generates executive summaries for faster review.
+* **Tech Stack:** Python, NLP, AI/ML, Streamlit
 
 ---
 
-### ⚖️ AI-Powered Legal Document Assistant  
-*An intelligent system for legal document analysis and risk detection*  
+### 📫 Let's Connect!
 
-- Automatically **summarizes legal documents**  
-- Identifies **potential risks and red flags**  
-- Generates **executive summaries** for faster review  
-- Tech Stack: Python, NLP, AI/ML  
+* **Portfolio:** [vikash-kumar-23.github.io/Portfolio/](https://vikash-kumar-23.github.io/Portfolio/)
+* **LinkedIn:** [vikash-kumar-4a4a39347](https://www.linkedin.com/in/vikash-kumar-4a4a39347/)
+* **Email:** vikashsio793@gmail.com
 
-🔗 **Live Project:**  
-https://legal-document-summarizer-project-nuaghjqlum4c5wk5l5tvwg.streamlit.app/
-
----
-
-## 🌍 Open Source Contributions
-
-I enjoy contributing to popular open-source projects by fixing bugs, improving functionality, and adding small but useful enhancements.
-
-### Recent Merged Contributions
-
-- **[python/mypy#20858](https://github.com/python/mypy/pull/20858)** — *Merged February 2026*  
-  Enhanced `stubtest` to properly check `Final` variables with literal values against their runtime counterparts. This improves the accuracy of type stub validation and prevents silent mismatches.
-
-- **[joomla/joomla-cms#47248](https://github.com/joomla/joomla-cms/pull/47248)** — *Merged March 2026*  
-  Fixed unnecessary loading of workflow graph assets and strings when the "Enable Workflows" option is disabled in Joomla 6.1. This optimizes page performance by conditionally including assets only when needed.
-
-- **[matplotlib/matplotlib#31323](https://github.com/matplotlib/matplotlib/pull/31323)** — *Merged March 2026*  
-  Prevented a crash when calling `.remove()` on a `SubFigure` that contains subplots. Added a safe guard in `Artist.remove()` and included a regression test.
-
-- **[vacanza/holidays#3376](https://github.com/vacanza/holidays/pull/3376)** — *Merged March 2026*  
-  Added `"TG"` as a subdivision alias for Telangana (`"TS"`) in the India holidays module. Updated documentation and ensured backward compatibility.
-
----
-
-These contributions span **type checking (mypy)**, **content management systems (Joomla)**, **data visualization (Matplotlib)**, and **Python date utilities (holidays)**.
-
-I'm always looking for more opportunities to contribute to open-source projects. Feel free to reach out if you have interesting issues or ideas!
-
-
-## 📫 Contact Me
-- 📧 Email: vikashsio793@gmail.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/vikash-kumar-4a4a39347/  
-- 🌐 Portfolio: https://vikash-kumar-23.github.io/Portfolio/
-
----
-
-## ⚡ Fun Fact
-I enjoy turning **ideas into working products** and improving them step by step 🚀
-
----
-
-⭐ *If you like my work, consider starring my repositories!*  
+⚡ **Fun Fact:** I enjoy turning ideas into working products and improving them step by step! 🚀  
+⭐ *If you like my work, consider starring my repositories!*
