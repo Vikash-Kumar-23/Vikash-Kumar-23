@@ -21,8 +21,12 @@ I am deeply passionate about the open-source community and regularly contribute 
 **🏆 Recent Merged Contributions:**
 
 * **[Matplotlib](https://github.com/matplotlib/matplotlib)**
+    *  [#31478](https://github.com/matplotlib/matplotlib/pull/31478) **[Merged]** Fixed errorbar autoscaling inconsistency on log axes — Resolved root-cause bug in `Collection.get_datalim` affecting log-scale behavior and added regression tests for consistency.
     * [`#31413`](https://github.com/matplotlib/matplotlib/pull/31413): **[ENH] Support partial `figsize` with `None`** — Enhanced the pyplot API to allow developers to specify partial figure dimensions, greatly improving flexibility in plot generation.
     * [`#31323`](https://github.com/matplotlib/matplotlib/pull/31323): **Fixed SubFigure `.remove()` crash** — Prevented application crashes when removing a SubFigure containing subplots by adding internal safeguards and regression tests.
+      
+ * **[CPython](https://github.com/python/cpython)**
+    * [#145198](https://github.com/python/cpython/pull/145198) — Fixed incorrect type annotation in `re` tokenizer documentation example
 * **[Python / mypy](https://github.com/python/mypy)**
     * [`#20858`](https://github.com/python/mypy/pull/20858): **Enhanced `stubtest` accuracy** — Upgraded the type-checker to properly validate `Final` variables with literal values against runtime counterparts, preventing silent mismatches.
 * **[Joomla CMS](https://github.com/joomla/joomla-cms)**
@@ -31,6 +35,7 @@ I am deeply passionate about the open-source community and regularly contribute 
     * [`#240`](https://github.com/arxlang/irx/pull/240): **Core Enhancements** — Contributed logic improvements and stability fixes to the `irx` compiler and toolchain codebase.
 * **[Python Holidays](https://github.com/vacanza/holidays)**
     * [`#3376`](https://github.com/vacanza/holidays/pull/3376): **Expanded Regional Support** — Added "TG" as a subdivision alias for Telangana in the India holidays module, updating docs and ensuring backward compatibility.
+    * [#3426](https://github.com/vacanza/holidays/pull/3426) — Added **Bonalu** public holiday for Telangana (TS) in India holidays package with proper year-specific mapping and tests
 
 > *I'm always looking for more opportunities to contribute! Feel free to reach out if you have interesting issues or ideas.*
 
